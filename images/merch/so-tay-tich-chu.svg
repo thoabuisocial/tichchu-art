@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+  <rect width="800" height="640" fill="#FFF3BF"/>
+  <circle cx="620" cy="160" r="96" fill="#FDC51A" opacity="0.45"/>
+
+  <!-- Sketchbook hard shadow -->
+  <rect x="206" y="108" width="336" height="432" rx="20" fill="#1F1B16"/>
+
+  <!-- Cream pages thickness edge -->
+  <rect x="196" y="102" width="336" height="426" rx="18" fill="#FFFDF4" stroke="#1F1B16" stroke-width="7"/>
+
+  <!-- Cloth cover -->
+  <rect x="184" y="92" width="330" height="424" rx="18" fill="#FDC51A" stroke="#1F1B16" stroke-width="7"/>
+
+  <!-- Cloth spine -->
+  <path d="M184 110 Q184 92 202 92 L238 92 L238 516 L202 516 Q184 516 184 498 Z" fill="#1F1B16"/>
+  <line x1="228" y1="106" x2="228" y2="502" stroke="#FFF3BF" stroke-width="3" stroke-dasharray="10 10" opacity="0.55"/>
+
+  <!-- Cream label plate on cover -->
+  <rect x="278" y="168" width="188" height="164" rx="14" fill="#FFFDF4" stroke="#1F1B16" stroke-width="6"/>
+  <circle cx="432" cy="298" r="10" fill="#FF4715"/>
+  <rect x="306" y="212" width="132" height="14" rx="7" fill="#1F1B16"/>
+  <rect x="322" y="242" width="100" height="10" rx="5" fill="#615648"/>
+  <rect x="306" y="294" width="86" height="8" rx="4" fill="#1F1B16"/>
+
+  <!-- Red-orange ribbon bookmark -->
+  <path d="M440 516 L440 578 L458 562 L476 578 L476 516 Z" fill="#FF4715" stroke="#1F1B16" stroke-width="5" stroke-linejoin="round"/>
+
+  <!-- Elastic closure band -->
+  <rect x="478" y="92" width="14" height="424" fill="#1F1B16"/>
+
+  <!-- Wooden sketch pencil -->
+  <g transform="translate(612 318) rotate(12)">
+    <rect x="-14" y="-170" width="28" height="295" rx="6" fill="#1F1B16" transform="translate(7 7)"/>
+    <rect x="-14" y="-170" width="28" height="295" rx="6" fill="#FFFDF4" stroke="#1F1B16" stroke-width="6"/>
+    <rect x="-14" y="-170" width="28" height="40" rx="5" fill="#FF4715" stroke="#1F1B16" stroke-width="6"/>
+    <rect x="-14" y="-134" width="28" height="18" fill="#FDC51A" stroke="#1F1B16" stroke-width="5"/>
+    <polygon points="-14,125 14,125 0,168" fill="#E8C79B" stroke="#1F1B16" stroke-width="6" stroke-linejoin="round"/>
+    <polygon points="-5,152 5,152 0,168" fill="#1F1B16"/>
+  </g>
+</svg>

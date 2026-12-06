@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" width="1600" height="1200">
+  <defs>
+    <linearGradient id="wallGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F2EA"/>
+      <stop offset="55%" stop-color="#EFEAE0"/>
+      <stop offset="100%" stop-color="#E4DDD0"/>
+    </linearGradient>
+    <radialGradient id="sunWash" cx="0.18" cy="0.15" r="0.72">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.72"/>
+      <stop offset="65%" stop-color="#F6F2EA" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#E4DDD0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D7C9B4"/>
+      <stop offset="100%" stop-color="#C4B299"/>
+    </linearGradient>
+    <linearGradient id="sofaBody" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E7E0D4"/>
+      <stop offset="100%" stop-color="#D4CBB9"/>
+    </linearGradient>
+    <linearGradient id="sofaSeat" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EFE9DF"/>
+      <stop offset="100%" stop-color="#DDD5C6"/>
+    </linearGradient>
+    <linearGradient id="oakGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B9966E"/>
+      <stop offset="100%" stop-color="#9A7650"/>
+    </linearGradient>
+    <linearGradient id="vaseGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#D9D1C5"/>
+      <stop offset="100%" stop-color="#AEA496"/>
+    </linearGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+  </defs>
+
+  <!-- Plaster Wall -->
+  <rect x="0" y="0" width="1600" height="915" fill="url(#wallGrad)"/>
+  <rect x="0" y="0" width="1600" height="915" fill="url(#sunWash)"/>
+
+  <!-- Subtle baseboard -->
+  <rect x="0" y="902" width="1600" height="18" fill="#DED7CA"/>
+  <line x1="0" y1="902" x2="1600" y2="902" stroke="#CFC7B8" stroke-width="1.5"/>
+
+  <!-- Warm Oak Floor -->
+  <rect x="0" y="920" width="1600" height="280" fill="url(#floorGrad)"/>
+  <line x1="0" y1="920" x2="1600" y2="920" stroke="#B4A188" stroke-width="2"/>
+  <g stroke="#B8A68D" stroke-width="1.2" opacity="0.45">
+    <line x1="0" y1="975" x2="1600" y2="975"/>
+    <line x1="0" y1="1040" x2="1600" y2="1040"/>
+    <line x1="0" y1="1115" x2="1600" y2="1115"/>
+    <line x1="220" y1="920" x2="150" y2="1200"/>
+    <line x1="560" y1="920" x2="520" y2="1200"/>
+    <line x1="940" y1="920" x2="970" y2="1200"/>
+    <line x1="1320" y1="920" x2="1390" y2="1200"/>
+  </g>
+
+  <!-- Left Oak Side Table + Ceramic Vase -->
+  <ellipse cx="195" cy="1058" rx="88" ry="13" fill="#6F5B45" opacity="0.28" filter="url(#softShadow)"/>
+  <rect x="136" y="875" width="10" height="178" rx="3" fill="#8C6946"/>
+  <rect x="244" y="875" width="10" height="178" rx="3" fill="#8C6946"/>
+  <rect x="108" y="860" width="174" height="16" rx="4" fill="url(#oakGrad)"/>
+  <!-- Ceramic vase -->
+  <path d="M172 860 C166 832 172 795 184 785 L184 764 L206 764 L206 785 C218 795 224 832 218 860 Z" fill="url(#vaseGrad)"/>
+  <g stroke="#6D725D" stroke-width="2.4" fill="none" stroke-linecap="round">
+    <path d="M195 764 Q192 715 170 676"/>
+    <path d="M196 764 Q206 720 225 690"/>
+  </g>
+  <g fill="#8B9177" opacity="0.88">
+    <ellipse cx="166" cy="672" rx="9" ry="4" transform="rotate(-28 166 672)"/>
+    <ellipse cx="182" cy="696" rx="8" ry="3.8" transform="rotate(24 182 696)"/>
+    <ellipse cx="228" cy="686" rx="9" ry="4" transform="rotate(32 228 686)"/>
+    <ellipse cx="212" cy="712" rx="8" ry="3.8" transform="rotate(-20 212 712)"/>
+  </g>
+
+  <!-- Floor & Wall Shadow behind Sofa -->
+  <ellipse cx="815" cy="1062" rx="470" ry="20" fill="#685540" opacity="0.32" filter="url(#softShadow)"/>
+  <rect x="365" y="795" width="905" height="150" rx="18" fill="#8D7E6A" opacity="0.16" filter="url(#softShadow)"/>
+
+  <!-- Minimalist Japandi Linen Sofa -->
+  <rect x="415" y="1008" width="16" height="46" rx="4" fill="#8D6A46"/>
+  <rect x="1185" y="1008" width="16" height="46" rx="4" fill="#8D6A46"/>
+  <!-- Base frame -->
+  <rect x="355" y="968" width="890" height="42" rx="8" fill="#9E7B56"/>
+  <!-- Backrest cushions -->
+  <rect x="372" y="782" width="424" height="155" rx="22" fill="url(#sofaBody)"/>
+  <rect x="804" y="782" width="424" height="155" rx="22" fill="url(#sofaBody)"/>
+  <!-- Armrests -->
+  <rect x="345" y="846" width="58" height="145" rx="18" fill="url(#sofaBody)"/>
+  <rect x="1197" y="846" width="58" height="145" rx="18" fill="url(#sofaBody)"/>
+  <!-- Seat cushions -->
+  <rect x="396" y="896" width="402" height="78" rx="16" fill="url(#sofaSeat)"/>
+  <rect x="802" y="896" width="402" height="78" rx="16" fill="url(#sofaSeat)"/>
+  <!-- Accent pillows -->
+  <rect x="412" y="822" width="108" height="86" rx="14" transform="rotate(-6 466 865)" fill="#C6B196"/>
+  <rect x="1088" y="824" width="104" height="84" rx="14" transform="rotate(7 1140 866)" fill="#B59F84"/>
+</svg>

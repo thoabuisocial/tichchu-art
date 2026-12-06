@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+  <defs>
+    <linearGradient id="sunsetGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDC51A"/>
+      <stop offset="55%" stop-color="#FF7F3F"/>
+      <stop offset="100%" stop-color="#FF4715"/>
+    </linearGradient>
+    <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D5A7B"/>
+      <stop offset="100%" stop-color="#1E3A52"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="640" fill="#FFF3BF"/>
+  <circle cx="645" cy="125" r="78" fill="#FDC51A" opacity="0.45"/>
+  <circle cx="145" cy="520" r="95" fill="#FF4715" opacity="0.12"/>
+
+  <!-- Hard shadow behind tote bag -->
+  <path d="M242 225 L574 225 L592 558 Q592 574 574 574 L242 574 Q224 574 224 558 Z" fill="#1F1B16" opacity="0.92"/>
+
+  <!-- Tote handles -->
+  <path d="M312 216 C312 96 488 96 488 216" fill="none" stroke="#1F1B16" stroke-width="26" stroke-linecap="round"/>
+  <path d="M312 216 C312 96 488 96 488 216" fill="none" stroke="#FFFDF4" stroke-width="14" stroke-linecap="round"/>
+
+  <!-- Tote body -->
+  <path d="M226 210 L574 210 L592 544 Q592 560 574 560 L226 560 Q208 560 208 544 Z" fill="#FFFDF4" stroke="#1F1B16" stroke-width="8" stroke-linejoin="round"/>
+  <line x1="218" y1="240" x2="582" y2="240" stroke="#1F1B16" stroke-width="3" stroke-dasharray="10 8" opacity="0.45"/>
+
+  <!-- Artwork print on tote ("Nắng Chiều") -->
+  <rect x="274" y="274" width="252" height="214" rx="12" fill="#FFF3BF" stroke="#1F1B16" stroke-width="6"/>
+  <clipPath id="printClip">
+    <rect x="280" y="280" width="240" height="202" rx="8"/>
+  </clipPath>
+  <g clip-path="url(#printClip)">
+    <rect x="280" y="280" width="240" height="122" fill="url(#sunsetGrad)"/>
+    <circle cx="400" cy="378" r="42" fill="#FFFDF4" opacity="0.92"/>
+    <rect x="280" y="396" width="240" height="86" fill="url(#seaGrad)"/>
+    <path d="M295 415 Q400 404 505 415" fill="none" stroke="#FDC51A" stroke-width="5" stroke-linecap="round"/>
+    <path d="M332 438 Q400 430 468 438" fill="none" stroke="#FF7F3F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M362 458 Q400 452 438 458" fill="none" stroke="#FFF3BF" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Brand tag on tote -->
+  <rect x="330" y="504" width="140" height="30" rx="15" fill="#FDC51A" stroke="#1F1B16" stroke-width="4"/>
+  <circle cx="446" cy="519" r="5" fill="#FF4715"/>
+  <rect x="348" y="516" width="80" height="6" rx="3" fill="#1F1B16"/>
+</svg>

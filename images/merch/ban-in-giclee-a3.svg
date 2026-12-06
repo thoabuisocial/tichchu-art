@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" width="800" height="640">
+  <defs>
+    <linearGradient id="skyPrint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3BF"/>
+      <stop offset="52%" stop-color="#FDC51A"/>
+      <stop offset="100%" stop-color="#FF7F3F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="640" fill="#FFFDF4"/>
+  <circle cx="170" cy="495" r="110" fill="#FFF3BF"/>
+  <circle cx="645" cy="145" r="78" fill="#FDC51A" opacity="0.4"/>
+
+  <!-- Museum A3 print sheet shadow -->
+  <rect x="218" y="78" width="380" height="494" rx="8" fill="#1F1B16"/>
+
+  <!-- Museum A3 cotton paper -->
+  <rect x="206" y="66" width="380" height="494" rx="8" fill="#FFFFFF" stroke="#1F1B16" stroke-width="7"/>
+
+  <!-- Inner artwork -->
+  <rect x="252" y="112" width="288" height="368" rx="4" fill="url(#skyPrint)" stroke="#1F1B16" stroke-width="5"/>
+  <circle cx="396" cy="248" r="56" fill="#FF4715" stroke="#1F1B16" stroke-width="4"/>
+  <path d="M252 356 Q332 320 404 352 T540 344 L540 480 L252 480 Z" fill="#2A4D69" stroke="#1F1B16" stroke-width="4"/>
+  <path d="M252 414 Q346 392 426 416 T540 408 L540 480 L252 480 Z" fill="#1F1B16" opacity="0.88"/>
+  <path d="M322 446 Q396 432 470 446" fill="none" stroke="#FDC51A" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Edition stamp & artist signature line -->
+  <rect x="254" y="508" width="112" height="8" rx="4" fill="#1F1B16"/>
+  <rect x="254" y="524" width="68" height="6" rx="3" fill="#615648"/>
+  <circle cx="524" cy="518" r="13" fill="#FF4715" stroke="#1F1B16" stroke-width="4"/>
+</svg>

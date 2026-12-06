@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>art team TÍCH CHU. — Xưởng Vẽ &amp; Phòng Tranh Độc Lập</title>
+  <meta name="description" content="art team TÍCH CHU. — Xưởng vẽ độc lập lưu giữ ánh sáng, sắc màu và những câu chuyện đời thường qua tranh sơn dầu, màu nước, ký họa, giải pháp mỹ thuật và Art Merchandise.">
+  <meta name="theme-color" content="#FFF3BF">
+  <link rel="canonical" href="https://tichchu.art/">
+
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+
+  <!-- Open Graph (Facebook / Zalo) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="art team TÍCH CHU.">
+  <meta property="og:url" content="https://tichchu.art/">
+  <meta property="og:title" content="art team TÍCH CHU. — Xưởng Vẽ &amp; Phòng Tranh Độc Lập">
+  <meta property="og:description" content="Khám phá bộ sưu tập tranh sơn dầu, màu nước, ký họa nguyên bản, dịch vụ giải pháp mỹ thuật và Art Merchandise từ art team TÍCH CHU.">
+  <meta property="og:image" content="https://tichchu.art/images/og-cover.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo và bảng màu nhận diện thương hiệu art team TÍCH CHU.">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="art team TÍCH CHU. — Xưởng Vẽ &amp; Phòng Tranh Độc Lập">
+  <meta name="twitter:description" content="Khám phá bộ sưu tập tranh sơn dầu, màu nước, ký họa nguyên bản, giải pháp mỹ thuật và Art Merchandise từ art team TÍCH CHU.">
+  <meta name="twitter:image" content="https://tichchu.art/images/og-cover.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ArtGallery",
+    "name": "art team TÍCH CHU.",
+    "url": "https://tichchu.art/",
+    "email": "thoa.bui.social@gmail.com",
+    "logo": "https://tichchu.art/images/logo-transparent.png",
+    "image": "https://tichchu.art/images/og-cover.png",
+    "description": "Xưởng vẽ độc lập lưu giữ ánh sáng, sắc màu và những câu chuyện đời thường qua tranh sơn dầu, màu nước và ký họa nguyên bản."
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/artworks.js"></script>
+  <script defer src="js/room-preview.js"></script>
+  <script defer src="js/merch-solutions.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="art team TÍCH CHU.">
+        <img src="images/logo-transparent.png" alt="art team TÍCH CHU." class="brand-logo">
+      </a>
+      <nav id="site-nav" class="site-nav" aria-label="Điều hướng chính">
+        <a href="#gallery">Bộ sưu tập</a>
+        <a href="#art-solutions">Giải pháp mỹ thuật</a>
+        <a href="#merchandise">Art Merchandise</a>
+        <a href="#about">Về chúng mình</a>
+        <a href="#contact">Liên hệ</a>
+        <button type="button" class="nav-room-btn" id="open-room-nav-btn">Ướm tranh lên tường</button>
+      </nav>
+      <div class="header-tools">
+        <button type="button" id="open-cart-btn" class="cart-nav-btn" aria-label="Mở giỏ đặt hàng Art Merchandise">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
+            <path d="M3 6h18"></path>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-nav-label">Giỏ hàng</span>
+          <span id="cart-count-badge" class="cart-count-badge">0</span>
+        </button>
+        <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="site-nav">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hand-kicker">Chào bạn ghé xưởng vẽ</p>
+          <h1 class="hero-title">
+            <span class="brand-line-sub">art team</span>
+            <span class="brand-line-main">TÍCH CHU<span class="brand-dot" aria-hidden="true">.</span></span>
+          </h1>
+          <p class="hero-subtitle" data-config="tagline">
+            Xưởng vẽ độc lập lưu giữ ánh sáng, sắc màu và những câu chuyện đời thường qua từng bức tranh thủ công nguyên bản.
+          </p>
+          <div class="hero-actions">
+            <a href="#gallery" class="btn-primary">
+              <span>Khám phá bộ sưu tập</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14"></path>
+                <path d="m19 12-7 7-7-7"></path>
+              </svg>
+            </a>
+            <button type="button" class="btn-secondary" id="open-room-hero-btn">Ướm tranh lên tường</button>
+          </div>
+        </div>
+
+        <div class="hero-showcase">
+          <div class="hero-logo-card">
+            <img src="images/logo-transparent.png" alt="Logo art team TÍCH CHU." class="hero-logo-img">
+            <div class="hero-logo-tags">
+              <span class="studio-pill">Sơn dầu</span>
+              <span class="studio-pill">Màu nước</span>
+              <span class="studio-pill">Ký họa</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="gallery-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="hand-kicker">Tác phẩm chọn lọc</p>
+            <h2 class="section-title">Bộ sưu tập<span class="brand-dot" aria-hidden="true">.</span></h2>
+          </div>
+          <p id="gallery-count" class="gallery-count" aria-live="polite">6 tác phẩm</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Lọc thể loại tranh">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-category="all">
+            <span>Tất cả</span>
+            <span class="filter-count" data-count-for="all">0</span>
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="son-dau">
+            <span>Sơn dầu</span>
+            <span class="filter-count" data-count-for="son-dau">0</span>
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="mau-nuoc">
+            <span>Màu nước</span>
+            <span class="filter-count" data-count-for="mau-nuoc">0</span>
+          </button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-category="ky-hoa">
+            <span>Ký họa</span>
+            <span class="filter-count" data-count-for="ky-hoa">0</span>
+          </button>
+        </div>
+
+        <div id="gallery-grid" class="masonry-grid" aria-live="polite"></div>
+
+        <p id="gallery-empty" class="gallery-empty" hidden>
+          Hiện chưa có tác phẩm nào trong thể loại này.
+        </p>
+      </div>
+    </section>
+
+    <section id="art-solutions" class="solutions-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="hand-kicker">Dịch vụ từ xưởng</p>
+            <h2 class="section-title">Giải pháp mỹ thuật<span class="brand-dot" aria-hidden="true">.</span></h2>
+          </div>
+          <p class="section-side-note">May đo theo kiến trúc, ánh sáng &amp; câu chuyện riêng của bạn.</p>
+        </div>
+
+        <div id="solutions-grid" class="solutions-grid"></div>
+
+        <div class="process-box" aria-label="Quy trình làm việc">
+          <p class="process-heading">Quy trình làm việc 3 bước tại art team TÍCH CHU<span class="brand-dot" aria-hidden="true">.</span></p>
+          <ol id="workflow-steps" class="workflow-steps"></ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="merchandise" class="merch-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="hand-kicker">Ấn phẩm &amp; phụ kiện vẽ tay</p>
+            <h2 class="section-title">Art Merchandise<span class="brand-dot" aria-hidden="true">.</span></h2>
+          </div>
+          <p id="merch-count" class="gallery-count" aria-live="polite">4 sản phẩm</p>
+        </div>
+
+        <div class="filter-bar merch-filter-bar" role="tablist" aria-label="Lọc danh mục Art Merchandise">
+          <button type="button" class="filter-btn merch-filter-btn is-active" role="tab" aria-selected="true" data-merch-category="all">
+            <span>Tất cả</span>
+            <span class="filter-count" data-merch-count-for="all">4</span>
+          </button>
+          <button type="button" class="filter-btn merch-filter-btn" role="tab" aria-selected="false" data-merch-category="tranh-in">
+            <span>Tranh in &amp; Postcard</span>
+            <span class="filter-count" data-merch-count-for="tranh-in">2</span>
+          </button>
+          <button type="button" class="filter-btn merch-filter-btn" role="tab" aria-selected="false" data-merch-category="phu-kien-vai">
+            <span>Phụ kiện vải</span>
+            <span class="filter-count" data-merch-count-for="phu-kien-vai">1</span>
+          </button>
+          <button type="button" class="filter-btn merch-filter-btn" role="tab" aria-selected="false" data-merch-category="do-dung-nghe-thuat">
+            <span>Đồ dùng nghệ thuật</span>
+            <span class="filter-count" data-merch-count-for="do-dung-nghe-thuat">1</span>
+          </button>
+        </div>
+
+        <div id="merch-grid" class="merch-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <!--
+            Để thay bằng ảnh nhóm họa sĩ hoặc góc xưởng vẽ:
+            1. Đặt ảnh vào thư mục images/ (ví dụ: images/studio-team.jpg)
+            2. Thay thế thẻ img bên dưới bằng đường dẫn ảnh của bạn.
+          -->
+          <div class="artist-plate">
+            <div class="artist-plate-inner">
+              <span class="plate-label">INDIE ART STUDIO · THỦ CÔNG NGUYÊN BẢN</span>
+              <img src="images/logo-transparent.png" alt="Logo art team TÍCH CHU." class="about-logo-img" loading="lazy">
+              <span class="plate-caption">Sơn dầu · Màu nước · Ký họa</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <p class="hand-kicker">Chuyện của tụi mình</p>
+          <h2 class="section-title">
+            <span class="brand-line-sub">art team</span>
+            <span class="brand-line-main">TÍCH CHU<span class="brand-dot" aria-hidden="true">.</span></span>
+          </h2>
+          <p class="about-text">
+            <strong>art team TÍCH CHU.</strong> là tập thể họa sĩ trẻ yêu sự mộc mạc, ánh nắng tự nhiên và những lát cắt dịu dàng của đời sống thường ngày. Từ mặt biển cuối chiều, góc phố sau cơn mưa cho đến ly cà phê sáng sớm, mỗi tác phẩm đều được chúng mình vẽ tay tỉ mỉ bằng cảm xúc nguyên bản nhất.
+          </p>
+          <p class="about-text">
+            Tất cả tranh tại xưởng đều là bản gốc vẽ thủ công trên toan lanh và giấy mỹ thuật cao cấp — sẵn sàng đồng hành cùng không gian sống ấm áp hoặc được sáng tác riêng theo câu chuyện của bạn.
+          </p>
+
+          <dl class="about-facts">
+            <div>
+              <dt>Chất liệu chính</dt>
+              <dd>Sơn dầu trên toan, Màu nước Arches, Than chì &amp; Mực</dd>
+            </div>
+            <div>
+              <dt>Phong cách</dt>
+              <dd>Xưởng vẽ độc lập — Ấm áp, giàu màu sắc &amp; tự nhiên</dd>
+            </div>
+            <div>
+              <dt>Dịch vụ</dt>
+              <dd>Giao lưu tranh nguyên bản &amp; Nhận đặt vẽ theo yêu cầu</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="hand-kicker">Gửi lời nhắn cho xưởng</p>
+          <h2 class="section-title">Liên hệ &amp; Đặt vẽ<span class="brand-dot" aria-hidden="true">.</span></h2>
+          <p class="contact-lead">
+            Nếu bạn rung động trước một tác phẩm trong bộ sưu tập hoặc muốn đặt art team TÍCH CHU. vẽ riêng theo kích thước và không gian nhà bạn, hãy nhắn ngay cho tụi mình nhé.
+          </p>
+
+          <ul class="contact-links">
+            <li class="contact-link-item">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-row">
+                <a href="mailto:thoa.bui.social@gmail.com" class="contact-link" data-config-mailto="email" data-config="email">thoa.bui.social@gmail.com</a>
+                <button type="button" id="copy-email-btn" class="btn-ghost-sm" aria-label="Sao chép địa chỉ email">Sao chép</button>
+              </div>
+              <span id="copy-feedback" class="copy-feedback" role="status" aria-live="polite"></span>
+            </li>
+            <li class="contact-link-item">
+              <span class="contact-label">Facebook</span>
+              <a href="https://facebook.com/artteamtichchu" target="_blank" rel="noopener noreferrer" class="contact-link" data-config-href="facebookUrl" data-config="facebookHandle">fb.com/artteamtichchu</a>
+            </li>
+            <li class="contact-link-item">
+              <span class="contact-label">Instagram</span>
+              <a href="https://instagram.com/artteam.tichchu" target="_blank" rel="noopener noreferrer" class="contact-link" data-config-href="instagramUrl" data-config="instagramHandle">@artteam.tichchu</a>
+            </li>
+          </ul>
+
+          <div class="contact-cta-wrap">
+            <a href="mailto:thoa.bui.social@gmail.com?subject=Li%C3%AAn%20h%E1%BB%87%20%C4%91%E1%BA%B7t%20v%E1%BA%BD%20%2F%20mua%20tranh" class="btn-primary" id="direct-email-cta">
+              <span>Gửi email đặt vẽ / mua tranh</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"></path>
+                <path d="m12 5 7 7-7 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form id="contact-form" class="contact-form" novalidate>
+            <input type="text" id="contact-honey" name="_honey" tabindex="-1" autocomplete="off" hidden aria-hidden="true">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name-input">Họ và tên <span aria-hidden="true">*</span></label>
+                <input type="text" id="name-input" name="name" placeholder="Nguyễn Văn A" required>
+              </div>
+              <div class="form-field">
+                <label for="email-input">Email / Zalo / SĐT <span aria-hidden="true">*</span></label>
+                <input type="text" id="email-input" name="contact" placeholder="email@ten.com hoặc SĐT / Zalo" required>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="subject-select">Nhu cầu</label>
+                <select id="subject-select" name="subject">
+                  <option value="Mua tranh có sẵn">Mua tranh có sẵn</option>
+                  <option value="Đặt vẽ theo yêu cầu">Đặt vẽ theo yêu cầu</option>
+                  <option value="Tư vấn giải pháp mỹ thuật">Tư vấn giải pháp mỹ thuật</option>
+                  <option value="Đặt mua Art Merchandise">Đặt mua Art Merchandise</option>
+                  <option value="Triển lãm &amp; Hợp tác">Triển lãm &amp; Hợp tác</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="artwork-input">Tác phẩm quan tâm</label>
+                <input type="text" id="artwork-input" name="artwork" placeholder="Ví dụ: Hoàng hôn biển lặng">
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="message-input">Lời nhắn <span aria-hidden="true">*</span></label>
+              <textarea id="message-input" name="message" rows="4" placeholder="Chia sẻ kích thước mong muốn, không gian treo tranh hoặc câu hỏi của bạn..." required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="contact-submit-btn" class="btn-primary">Gửi yêu cầu</button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite" hidden>
+              <p id="form-status-text"></p>
+              <button type="button" id="copy-inquiry-btn" class="btn-ghost-sm" hidden>Sao chép email thoa.bui.social@gmail.com</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="images/logo-transparent.png" alt="art team TÍCH CHU." class="footer-logo" loading="lazy">
+        <p>© <span id="footer-year">2026</span> <span data-config="galleryName">art team TÍCH CHU.</span> Bảo lưu mọi quyền.</p>
+      </div>
+      <a href="#hero" class="back-to-top">Lên đầu trang ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Đóng (Esc)">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M18 6 6 18"></path>
+        <path d="m6 6 12 12"></path>
+      </svg>
+    </button>
+
+    <button type="button" id="lightbox-prev" class="lightbox-nav lightbox-prev" aria-label="Tranh trước">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m15 18-6-6 6-6"></path>
+      </svg>
+    </button>
+
+    <button type="button" id="lightbox-next" class="lightbox-nav lightbox-next" aria-label="Tranh tiếp theo">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="m9 18 6-6-6-6"></path>
+      </svg>
+    </button>
+
+    <div class="lightbox-content">
+      <figure class="lightbox-stage">
+        <img id="lightbox-img" src="" alt="">
+      </figure>
+
+      <aside class="lightbox-info">
+        <div class="lightbox-info-top">
+          <span id="lightbox-category" class="lightbox-category"></span>
+          <span id="lightbox-counter" class="lightbox-counter"></span>
+        </div>
+
+        <h3 id="lightbox-title" class="lightbox-title"></h3>
+
+        <dl class="lightbox-meta">
+          <div>
+            <dt>Chất liệu</dt>
+            <dd id="lightbox-medium"></dd>
+          </div>
+          <div>
+            <dt>Kích thước</dt>
+            <dd id="lightbox-dimensions"></dd>
+          </div>
+          <div>
+            <dt>Năm sáng tác</dt>
+            <dd id="lightbox-year"></dd>
+          </div>
+          <div>
+            <dt>Tình trạng</dt>
+            <dd id="lightbox-status"></dd>
+          </div>
+        </dl>
+
+        <p id="lightbox-desc" class="lightbox-desc"></p>
+
+        <div class="lightbox-actions">
+          <button type="button" id="lightbox-room-btn" class="btn-light-solid">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="18" height="18" rx="1"></rect>
+              <rect x="7" y="7" width="10" height="10"></rect>
+            </svg>
+            <span>Ướm tranh lên tường</span>
+          </button>
+          <button type="button" id="lightbox-inquire" class="btn-light-outline">
+            Liên hệ về bức tranh này
+          </button>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- View in Room Modal -->
+  <div id="room-modal" class="room-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="room-modal-title">
+    <div class="room-modal-header">
+      <div class="room-modal-heading">
+        <h2 id="room-modal-title" class="room-modal-title">Ướm tranh lên tường<span class="brand-dot" aria-hidden="true">.</span></h2>
+        <span id="room-current-artwork-label" class="room-current-artwork-label"></span>
+      </div>
+      <button type="button" id="room-modal-close" class="room-modal-close" aria-label="Đóng phòng ướm tranh (Esc)">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+    </div>
+
+    <div class="room-modal-body">
+      <div class="room-stage-col">
+        <div id="room-stage-alert" class="room-stage-alert" role="status" aria-live="polite" hidden></div>
+        <div class="room-stage-surface">
+          <div id="room-canvas-frame" class="room-canvas-frame">
+            <img id="room-wall-img" src="" alt="Không gian tường để ướm tranh">
+            <div id="room-artwork-layer" class="room-artwork-layer" data-frame="none" role="application" aria-label="Bức tranh đang ướm thử — kéo để di chuyển vị trí">
+              <div class="room-artwork-shadow-wrap">
+                <div class="room-artwork-frame-box">
+                  <div class="room-artwork-mat">
+                    <img id="room-artwork-img" src="" alt="" draggable="false">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="room-stage-hint">Kéo trực tiếp bức tranh trên tường để di chuyển vị trí</p>
+      </div>
+
+      <aside class="room-controls-col" aria-label="Bảng tùy chỉnh ướm tranh">
+        <div class="room-control-section">
+          <h3 class="room-control-heading">1. Không gian tường</h3>
+          <input type="file" id="room-upload-input" accept="image/*,.heic,.heif" hidden>
+          <button type="button" id="room-upload-btn" class="room-upload-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+            <span>Tải / chụp ảnh tường của bạn</span>
+          </button>
+          <div id="room-sample-list" class="room-sample-list" aria-label="Ảnh tường mẫu"></div>
+        </div>
+
+        <div class="room-control-section">
+          <h3 class="room-control-heading">2. Chọn tác phẩm</h3>
+          <div id="room-artwork-list" class="room-artwork-list" aria-label="Danh sách tác phẩm"></div>
+        </div>
+
+        <div class="room-control-section">
+          <h3 class="room-control-heading">3. Kiểu khung tranh</h3>
+          <div class="frame-picker" role="radiogroup" aria-label="Chọn kiểu khung tranh">
+            <button type="button" class="frame-option is-active" data-frame="none" aria-checked="true">
+              <span class="frame-swatch frame-swatch-none"></span>
+              <span>Không khung</span>
+            </button>
+            <button type="button" class="frame-option" data-frame="wood" aria-checked="false">
+              <span class="frame-swatch frame-swatch-wood"></span>
+              <span>Khung gỗ nâu</span>
+            </button>
+            <button type="button" class="frame-option" data-frame="black" aria-checked="false">
+              <span class="frame-swatch frame-swatch-black"></span>
+              <span>Khung đen</span>
+            </button>
+            <button type="button" class="frame-option" data-frame="white-mat" aria-checked="false">
+              <span class="frame-swatch frame-swatch-white"></span>
+              <span>Khung trắng bo</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="room-control-section">
+          <h3 class="room-control-heading">4. Điều chỉnh hiển thị</h3>
+          <div class="room-slider-group">
+            <label class="room-slider-item" for="room-size-range">
+              <span class="room-slider-head">
+                <span>Kích thước tranh</span>
+                <output id="room-size-val">30%</output>
+              </span>
+              <input type="range" id="room-size-range" min="12" max="70" step="1" value="30">
+            </label>
+
+            <label class="room-slider-item" for="room-brightness-range">
+              <span class="room-slider-head">
+                <span>Độ sáng ánh sáng</span>
+                <output id="room-brightness-val">100%</output>
+              </span>
+              <input type="range" id="room-brightness-range" min="60" max="135" step="1" value="100">
+            </label>
+
+            <label class="room-slider-item" for="room-shadow-range">
+              <span class="room-slider-head">
+                <span>Độ đậm bóng đổ</span>
+                <output id="room-shadow-val">45%</output>
+              </span>
+              <input type="range" id="room-shadow-range" min="0" max="100" step="1" value="45">
+            </label>
+
+            <label class="room-slider-item" for="room-tilt-range">
+              <span class="room-slider-head">
+                <span>Nghiêng phối cảnh</span>
+                <output id="room-tilt-val">0°</output>
+              </span>
+              <input type="range" id="room-tilt-range" min="-30" max="30" step="1" value="0">
+            </label>
+          </div>
+        </div>
+
+        <div class="room-panel-actions">
+          <button type="button" id="room-export-btn" class="btn-primary room-export-btn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Tải ảnh xem thử</span>
+          </button>
+          <button type="button" id="room-reset-btn" class="btn-ghost-sm room-reset-btn">Đặt lại</button>
+          <p id="room-export-status" class="room-export-status" role="status" aria-live="polite"></p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Quick Order Cart Drawer -->
+  <div id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cart-drawer-title">
+    <div class="cart-drawer-backdrop" data-cart-close></div>
+    <aside class="cart-drawer-panel">
+      <div class="cart-drawer-header">
+        <div class="cart-drawer-heading">
+          <h2 id="cart-drawer-title" class="cart-drawer-title">Giỏ đặt hàng<span class="brand-dot" aria-hidden="true">.</span></h2>
+          <span id="cart-drawer-count" class="cart-drawer-count">0 sản phẩm</span>
+        </div>
+        <button type="button" id="cart-drawer-close" class="room-modal-close" aria-label="Đóng giỏ đặt hàng (Esc)">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 6 6 18"></path>
+            <path d="m6 6 12 12"></path>
+          </svg>
+        </button>
+      </div>
+
+      <div class="cart-drawer-body">
+        <div id="cart-items-list" class="cart-items-list"></div>
+        <div id="cart-empty-state" class="cart-empty-state" hidden>
+          <p>Giỏ hàng của bạn đang trống.</p>
+          <a href="#merchandise" class="btn-secondary" id="cart-browse-merch">Xem Art Merchandise</a>
+        </div>
+      </div>
+
+      <div class="cart-drawer-footer">
+        <div class="cart-subtotal-row">
+          <span>Tổng tạm tính</span>
+          <strong id="cart-subtotal">0₫</strong>
+        </div>
+        <p class="cart-note">Đặt hàng trực tiếp không qua trung gian — tụi mình sẽ liên hệ xác nhận qua Zalo/Email.</p>
+        <div class="cart-footer-actions">
+          <button type="button" id="cart-checkout-btn" class="btn-primary cart-checkout-btn">Chuyển sang form đặt hàng</button>
+          <button type="button" id="cart-clear-btn" class="btn-ghost-sm">Xóa hết</button>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Cart Toast -->
+  <div id="cart-toast" class="cart-toast" role="status" aria-live="polite" hidden>
+    <span id="cart-toast-text">Đã thêm sản phẩm vào đơn.</span>
+    <button type="button" id="cart-toast-open" class="cart-toast-open">Xem giỏ</button>
+  </div>
+</body>
+</html>
