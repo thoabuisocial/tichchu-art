@@ -66,15 +66,6 @@
         <button type="button" class="nav-room-btn" id="open-room-nav-btn">Ướm tranh lên tường</button>
       </nav>
       <div class="header-tools">
-        <button type="button" id="open-cart-btn" class="cart-nav-btn" aria-label="Mở giỏ đặt hàng Art Merchandise">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"></path>
-            <path d="M3 6h18"></path>
-            <path d="M16 10a4 4 0 0 1-8 0"></path>
-          </svg>
-          <span class="cart-nav-label">Giỏ hàng</span>
-          <span id="cart-count-badge" class="cart-count-badge">0</span>
-        </button>
         <button type="button" id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="site-nav">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6"></line>
@@ -335,6 +326,17 @@
               <textarea id="message-input" name="message" rows="4" placeholder="Chia sẻ kích thước mong muốn, không gian treo tranh hoặc câu hỏi của bạn..." required></textarea>
             </div>
 
+            <div class="form-consent" id="form-consent-wrap">
+              <label class="consent-label" for="privacy-consent-checkbox">
+                <input type="checkbox" id="privacy-consent-checkbox" name="privacy_consent">
+                <span>
+                  Tôi đã đọc và đồng ý với
+                  <button type="button" class="inline-policy-link" data-open-privacy>Chính sách quyền riêng tư</button>
+                  của art team TÍCH CHU. về việc thu thập và xử lý thông tin liên hệ để tư vấn/báo giá.
+                </span>
+              </label>
+            </div>
+
             <div class="form-actions">
               <button type="submit" id="contact-submit-btn" class="btn-primary">Gửi yêu cầu</button>
             </div>
@@ -355,7 +357,10 @@
         <img src="images/logo-transparent.png" alt="art team TÍCH CHU." class="footer-logo" loading="lazy">
         <p>© <span id="footer-year">2026</span> <span data-config="galleryName">art team TÍCH CHU.</span> Bảo lưu mọi quyền.</p>
       </div>
-      <a href="#hero" class="back-to-top">Lên đầu trang ↑</a>
+      <div class="footer-actions">
+        <button type="button" class="footer-policy-btn" data-open-privacy>Chính sách quyền riêng tư</button>
+        <a href="#hero" class="back-to-top">Lên đầu trang ↑</a>
+      </div>
     </div>
   </footer>
 
@@ -562,16 +567,15 @@
     </div>
   </div>
 
-  <!-- Quick Order Cart Drawer -->
-  <div id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="cart-drawer-title">
-    <div class="cart-drawer-backdrop" data-cart-close></div>
-    <aside class="cart-drawer-panel">
-      <div class="cart-drawer-header">
-        <div class="cart-drawer-heading">
-          <h2 id="cart-drawer-title" class="cart-drawer-title">Giỏ đặt hàng<span class="brand-dot" aria-hidden="true">.</span></h2>
-          <span id="cart-drawer-count" class="cart-drawer-count">0 sản phẩm</span>
-        </div>
-        <button type="button" id="cart-drawer-close" class="room-modal-close" aria-label="Đóng giỏ đặt hàng (Esc)">
+  <!-- Privacy Policy Modal -->
+  <div id="privacy-modal" class="privacy-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="privacy-modal-title">
+    <div class="privacy-modal-backdrop" data-privacy-close></div>
+    <div class="privacy-modal-panel">
+      <div class="privacy-modal-header">
+        <h2 id="privacy-modal-title" class="privacy-modal-title">
+          Chính sách quyền riêng tư &amp; Bảo vệ dữ liệu cá nhân<span class="brand-dot" aria-hidden="true">.</span>
+        </h2>
+        <button type="button" id="privacy-modal-close" class="room-modal-close" aria-label="Đóng chính sách quyền riêng tư (Esc)">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M18 6 6 18"></path>
             <path d="m6 6 12 12"></path>
@@ -579,32 +583,60 @@
         </button>
       </div>
 
-      <div class="cart-drawer-body">
-        <div id="cart-items-list" class="cart-items-list"></div>
-        <div id="cart-empty-state" class="cart-empty-state" hidden>
-          <p>Giỏ hàng của bạn đang trống.</p>
-          <a href="#merchandise" class="btn-secondary" id="cart-browse-merch">Xem Art Merchandise</a>
-        </div>
+      <div class="privacy-modal-body">
+        <p class="privacy-intro">
+          <strong>art team TÍCH CHU.</strong> tôn trọng quyền riêng tư của bạn. Trang web hoạt động ở dạng phòng tranh tĩnh — chúng mình chỉ ghi nhận dữ liệu khi bạn chủ động điền và gửi biểu mẫu liên hệ.
+        </p>
+
+        <section class="privacy-item">
+          <h3>1. Dữ liệu cá nhân được thu thập</h3>
+          <p>
+            Khi bạn chủ động gửi biểu mẫu liên hệ, chúng mình chỉ thu thập các thông tin do bạn cung cấp gồm: <strong>Họ và tên</strong>, thông tin liên lạc (<strong>Email / Zalo / SĐT</strong>), nhu cầu quan tâm, tên tác phẩm/sản phẩm và lời nhắn tư vấn.
+          </p>
+          <p>
+            Riêng tính năng <strong>Ướm tranh lên tường</strong> xử lý ảnh phòng của bạn hoàn toàn trực tiếp trên trình duyệt — ảnh không được tải lên hay lưu trữ trên bất kỳ máy chủ nào.
+          </p>
+        </section>
+
+        <section class="privacy-item">
+          <h3>2. Mục đích sử dụng dữ liệu</h3>
+          <p>
+            Thông tin của bạn chỉ được sử dụng cho các mục đích hợp pháp sau: tư vấn chọn tranh và giải pháp mỹ thuật, báo giá đặt vẽ theo yêu cầu, xác nhận đặt Art Merchandise và hỗ trợ đóng gói, giao nhận tác phẩm.
+          </p>
+        </section>
+
+        <section class="privacy-item">
+          <h3>3. Cam kết bảo mật &amp; lưu trữ</h3>
+          <p>
+            Nội dung liên hệ được chuyển tiếp trực tiếp về hộp thư chính thức của xưởng tại <a href="mailto:thoa.bui.social@gmail.com" class="privacy-email-link">thoa.bui.social@gmail.com</a>. Chúng mình cam kết không bán, trao đổi hay chia sẻ trái phép thông tin cá nhân của bạn cho bất kỳ bên thứ ba nào (ngoại trừ trường hợp bắt buộc theo quy định pháp luật hoặc đơn vị vận chuyển khi giao tranh theo thỏa thuận với bạn).
+          </p>
+        </section>
+
+        <section class="privacy-item">
+          <h3>4. Quyền của bạn đối với dữ liệu cá nhân</h3>
+          <p>
+            Bạn luôn có quyền yêu cầu xem lại, chỉnh sửa, rút lại sự đồng ý hoặc yêu cầu xóa hoàn toàn dữ liệu liên hệ đã gửi bằng cách nhắn trực tiếp tới email <a href="mailto:thoa.bui.social@gmail.com" class="privacy-email-link">thoa.bui.social@gmail.com</a>.
+          </p>
+        </section>
       </div>
 
-      <div class="cart-drawer-footer">
-        <div class="cart-subtotal-row">
-          <span>Tổng tạm tính</span>
-          <strong id="cart-subtotal">0₫</strong>
-        </div>
-        <p class="cart-note">Đặt hàng trực tiếp không qua trung gian — tụi mình sẽ liên hệ xác nhận qua Zalo/Email.</p>
-        <div class="cart-footer-actions">
-          <button type="button" id="cart-checkout-btn" class="btn-primary cart-checkout-btn">Chuyển sang form đặt hàng</button>
-          <button type="button" id="cart-clear-btn" class="btn-ghost-sm">Xóa hết</button>
-        </div>
+      <div class="privacy-modal-footer">
+        <button type="button" id="privacy-modal-accept" class="btn-primary">Tôi đã đọc &amp; Đồng ý</button>
       </div>
-    </aside>
+    </div>
   </div>
 
-  <!-- Cart Toast -->
-  <div id="cart-toast" class="cart-toast" role="status" aria-live="polite" hidden>
-    <span id="cart-toast-text">Đã thêm sản phẩm vào đơn.</span>
-    <button type="button" id="cart-toast-open" class="cart-toast-open">Xem giỏ</button>
+  <!-- Privacy Consent Banner -->
+  <div id="privacy-banner" class="privacy-banner" role="region" aria-label="Thông báo quyền riêng tư" hidden>
+    <div class="container privacy-banner-inner">
+      <p class="privacy-banner-text">
+        Website chỉ ghi nhận thông tin khi bạn chủ động gửi biểu mẫu liên hệ; ảnh tải lên để ướm tranh được xử lý trực tiếp trên trình duyệt và không lưu máy chủ.
+      </p>
+      <div class="privacy-banner-actions">
+        <button type="button" class="privacy-banner-secondary" data-open-privacy>Xem chính sách</button>
+        <button type="button" id="privacy-banner-accept" class="privacy-banner-accept">Tôi đồng ý</button>
+      </div>
+    </div>
   </div>
 </body>
 </html>

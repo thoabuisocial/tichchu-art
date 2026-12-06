@@ -49,12 +49,23 @@
   const subjectSelect = document.getElementById('subject-select');
   const artworkInput = document.getElementById('artwork-input');
   const messageInput = document.getElementById('message-input');
+  const formConsentWrap = document.getElementById('form-consent-wrap');
+  const privacyConsentCheckbox = document.getElementById('privacy-consent-checkbox');
   const contactSubmitBtn = document.getElementById('contact-submit-btn');
   const formStatusEl = document.getElementById('form-status');
   const formStatusTextEl = document.getElementById('form-status-text');
   const copyInquiryBtn = document.getElementById('copy-inquiry-btn');
   const directEmailCta = document.getElementById('direct-email-cta');
   const footerYearEl = document.getElementById('footer-year');
+
+  // Privacy consent elements
+  const PRIVACY_STORAGE_KEY = 'tichchu_privacy_consent_v1';
+  const privacyBanner = document.getElementById('privacy-banner');
+  const privacyBannerAccept = document.getElementById('privacy-banner-accept');
+  const privacyModal = document.getElementById('privacy-modal');
+  const privacyModalClose = document.getElementById('privacy-modal-close');
+  const privacyModalAccept = document.getElementById('privacy-modal-accept');
+  let lastPrivacyTriggerEl = null;
 
   function applyConfig() {
     if (config.galleryName) {
@@ -316,6 +327,62 @@
     }
   }
 
+  function readPrivacyConsent() {
+    try {
+      return localStorage.getItem(PRIVACY_STORAGE_KEY) === 'accepted';
+    } catch {
+      return false;
+    }
+  }
+
+  function savePrivacyConsent() {
+    try {
+      localStorage.setItem(PRIVACY_STORAGE_KEY, 'accepted');
+    } catch {
+      // Ignore storage quota or private mode restrictions
+    }
+  }
+
+  function initPrivacyBanner() {
+    if (!privacyBanner) return;
+    privacyBanner.hidden = readPrivacyConsent();
+  }
+
+  function openPrivacyModal(triggerEl) {
+    if (!privacyModal) return;
+    lastPrivacyTriggerEl = triggerEl || document.activeElement;
+    privacyModal.classList.add('is-open');
+    privacyModal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('is-locked');
+    if (privacyModalClose) {
+      privacyModalClose.focus();
+    }
+  }
+
+  function closePrivacyModal() {
+    if (!privacyModal || !privacyModal.classList.contains('is-open')) return;
+    privacyModal.classList.remove('is-open');
+    privacyModal.setAttribute('aria-hidden', 'true');
+
+    const lightboxOpen = lightboxEl?.classList.contains('is-open');
+    const roomModalOpen = document.getElementById('room-modal')?.classList.contains('is-open');
+    if (!lightboxOpen && !roomModalOpen) {
+      document.body.classList.remove('is-locked');
+    }
+
+    if (lastPrivacyTriggerEl && typeof lastPrivacyTriggerEl.focus === 'function') {
+      lastPrivacyTriggerEl.focus();
+    }
+  }
+
+  function acceptPrivacyPolicy() {
+    savePrivacyConsent();
+    if (privacyBanner) {
+      privacyBanner.hidden = true;
+    }
+    closePrivacyModal();
+  }
+
   function showFormStatus(text, type = 'info', showCopyEmailBtn = false) {
     if (!formStatusEl || !formStatusTextEl) return;
     formStatusEl.hidden = false;
@@ -397,11 +464,43 @@
     });
 
     document.addEventListener('keydown', (event) => {
+      if (privacyModal?.classList.contains('is-open') && event.key === 'Escape') {
+        closePrivacyModal();
+        return;
+      }
       if (!lightboxEl || !lightboxEl.classList.contains('is-open')) return;
       if (event.key === 'Escape') closeLightbox();
       if (event.key === 'ArrowLeft') stepLightbox(-1);
       if (event.key === 'ArrowRight') stepLightbox(1);
     });
+
+    document.querySelectorAll('[data-open-privacy]').forEach((btn) => {
+      btn.addEventListener('click', () => openPrivacyModal(btn));
+    });
+
+    document.querySelectorAll('[data-privacy-close]').forEach((el) => {
+      el.addEventListener('click', closePrivacyModal);
+    });
+
+    if (privacyModalClose) {
+      privacyModalClose.addEventListener('click', closePrivacyModal);
+    }
+
+    if (privacyBannerAccept) {
+      privacyBannerAccept.addEventListener('click', acceptPrivacyPolicy);
+    }
+
+    if (privacyModalAccept) {
+      privacyModalAccept.addEventListener('click', acceptPrivacyPolicy);
+    }
+
+    if (privacyConsentCheckbox) {
+      privacyConsentCheckbox.addEventListener('change', () => {
+        if (privacyConsentCheckbox.checked && formConsentWrap) {
+          formConsentWrap.classList.remove('is-invalid');
+        }
+      });
+    }
 
     if (lightboxEl) {
       lightboxEl.addEventListener(
@@ -459,6 +558,21 @@
           return;
         }
 
+        if (!privacyConsentCheckbox || !privacyConsentCheckbox.checked) {
+          if (formConsentWrap) {
+            formConsentWrap.classList.add('is-invalid');
+          }
+          showFormStatus('Vui lòng tích đồng ý với Chính sách quyền riêng tư trước khi gửi lời nhắn.', 'error', false);
+          if (privacyConsentCheckbox) {
+            privacyConsentCheckbox.focus();
+          }
+          return;
+        }
+
+        if (formConsentWrap) {
+          formConsentWrap.classList.remove('is-invalid');
+        }
+
         if (honey) {
           contactForm.reset();
           return;
@@ -471,6 +585,7 @@
           'Nhu cầu': subjectType,
           'Tác phẩm quan tâm': artwork || 'Chưa chọn cụ thể',
           'Lời nhắn': message,
+          'Đồng ý chính sách quyền riêng tư': 'Đã đồng ý',
           _subject: 'Khách liên hệ mới từ website art team TÍCH CHU.',
           _template: 'table',
           _captcha: 'false',
@@ -505,9 +620,6 @@
           }
 
           contactForm.reset();
-          if (subjectType === 'Đặt mua Art Merchandise') {
-            window.MerchCart?.clearCart(true);
-          }
           showFormStatus(
             'Đã gửi lời nhắn thành công tới art team TÍCH CHU.! Tụi mình sẽ phản hồi bạn sớm nhất nhé.',
             'success',
@@ -547,5 +659,6 @@
   applyConfig();
   updateCategoryCounts();
   renderGallery();
+  initPrivacyBanner();
   bindEvents();
 })();
